@@ -1,0 +1,15 @@
+{
+  "name": "iwork-preview",
+  "version": "1.0.0",
+  "description": "Extract the embedded preview PDF from Apple iWork files (.pages, .numbers, .key) — read iWork documents on servers, Windows, or the browser without Apple's apps.",
+  "type": "module",
+  "main": "index.mjs",
+  "files": ["index.mjs"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["iwork", "pages", "numbers", "keynote", "apple", "pdf", "preview", "quicklook", "converter", "docx", "xlsx"],
+  "author": "Zac Frulloni",
+  "license": "MIT",
+  "homepage": "https://pagestoword.com",
+  "repository": { "type": "git", "url": "git+https://github.com/aidevelopers2/iwork-preview.git" },
+  "dependencies": { "fflate": "^0.8.2" }
+}
